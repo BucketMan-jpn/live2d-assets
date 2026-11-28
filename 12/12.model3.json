@@ -2,8 +2,10 @@
 	"Version": 3,
 	"FileReferences": {
 		"Moc": "12.moc3",
-		"Textures": "12.1024/texture_00.png",
-		"Physics" : "12.physics3.json",
+		"Textures": [
+			"12.1024/texture_00.png"
+		],
+		"Physics": "12.physics3.json",
                 "Motions" : { "Idle": [ { "File": "12.motion3.json" } ] }
 	},
 	"Groups": [
