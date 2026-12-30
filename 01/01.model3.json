@@ -1,0 +1,24 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "01.moc3",
+		"Textures": [
+			"01.512/texture_00.png"
+		],
+		"Physics": "01.physics3.json",
+		"DisplayInfo": "12.cdi3.json",
+                "Motions" : { "Idle": [ { "File": "01.motion3.json" } ] }
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		}
+	]
+}
